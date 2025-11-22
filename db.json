@@ -1,0 +1,304 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "name": "nginx",
+      "tag": "alpine",
+      "description": "Official nginx image - high performance web server and reverse proxy",
+      "size": "45MB",
+      "pulls": "12.3M",
+      "official": true,
+      "category": "web"
+    },
+    {
+      "id": 2,
+      "name": "postgres",
+      "tag": "latest",
+      "description": "The PostgreSQL object-relational database system",
+      "size": "374MB",
+      "pulls": "5.8M",
+      "official": true,
+      "category": "database"
+    },
+    {
+      "id": 3,
+      "name": "redis",
+      "tag": "alpine",
+      "description": "Redis in-memory data structure store used as database and cache",
+      "size": "32MB",
+      "pulls": "8.1M",
+      "official": true,
+      "category": "database"
+    },
+    {
+      "id": 4,
+      "name": "node",
+      "tag": "slim",
+      "description": "Node.js JavaScript runtime built on Chrome's V8 JavaScript engine",
+      "size": "178MB",
+      "pulls": "9.2M",
+      "official": true,
+      "category": "runtime"
+    },
+    {
+      "id": 5,
+      "name": "python",
+      "tag": "latest",
+      "description": "Python programming language runtime environment",
+      "size": "912MB",
+      "pulls": "7.4M",
+      "official": true,
+      "category": "runtime"
+    },
+    {
+      "id": 6,
+      "name": "mysql",
+      "tag": "latest",
+      "description": "MySQL open-source relational database management system",
+      "size": "519MB",
+      "pulls": "6.9M",
+      "official": true,
+      "category": "database"
+    },
+    {
+      "id": 7,
+      "name": "mongo",
+      "tag": "latest",
+      "description": "MongoDB document-oriented NoSQL database program",
+      "size": "692MB",
+      "pulls": "4.3M",
+      "official": true,
+      "category": "database"
+    },
+    {
+      "id": 8,
+      "name": "alpine",
+      "tag": "latest",
+      "description": "Minimal Docker image based on Alpine Linux with package manager",
+      "size": "5.6MB",
+      "pulls": "15.8M",
+      "official": true,
+      "category": "base"
+    },
+    {
+      "id": 9,
+      "name": "ubuntu",
+      "tag": "latest",
+      "description": "Ubuntu Linux base image with apt package manager",
+      "size": "77MB",
+      "pulls": "11.2M",
+      "official": true,
+      "category": "base"
+    },
+    {
+      "id": 10,
+      "name": "httpd",
+      "tag": "alpine",
+      "description": "Apache HTTP Server Project web server implementation",
+      "size": "55MB",
+      "pulls": "3.1M",
+      "official": true,
+      "category": "web"
+    },
+    {
+      "id": 11,
+      "name": "jenkins",
+      "tag": "latest",
+      "description": "Jenkins automation server for continuous integration",
+      "size": "512MB",
+      "pulls": "2.8M",
+      "official": true,
+      "category": "ci-cd"
+    },
+    {
+      "id": 12,
+      "name": "grafana",
+      "tag": "latest",
+      "description": "Grafana open platform for analytics and monitoring",
+      "size": "187MB",
+      "pulls": "1.5M",
+      "official": true,
+      "category": "monitoring"
+    },
+    {
+      "id": 13,
+      "name": "elasticsearch",
+      "tag": "latest",
+      "description": "Elasticsearch distributed RESTful search and analytics engine",
+      "size": "773MB",
+      "pulls": "3.6M",
+      "official": true,
+      "category": "search"
+    },
+    {
+      "id": 14,
+      "name": "rabbitmq",
+      "tag": "management",
+      "description": "RabbitMQ open source message broker software",
+      "size": "254MB",
+      "pulls": "2.1M",
+      "official": true,
+      "category": "messaging"
+    },
+    {
+      "id": 15,
+      "name": "mariadb",
+      "tag": "latest",
+      "description": "MariaDB community-developed fork of MySQL database",
+      "size": "402MB",
+      "pulls": "3.9M",
+      "official": true,
+      "category": "database"
+    },
+    {
+      "id": 16,
+      "name": "wordpress",
+      "tag": "php8.1",
+      "description": "WordPress open-source content management system",
+      "size": "543MB",
+      "pulls": "8.7M",
+      "official": true,
+      "category": "cms"
+    },
+    {
+      "id": 17,
+      "name": "tomcat",
+      "tag": "jre11",
+      "description": "Apache Tomcat open source implementation of Java Servlet",
+      "size": "367MB",
+      "pulls": "2.3M",
+      "official": true,
+      "category": "web"
+    },
+    {
+      "id": 18,
+      "name": "golang",
+      "tag": "alpine",
+      "description": "Go programming language build environment and runtime",
+      "size": "312MB",
+      "pulls": "4.2M",
+      "official": true,
+      "category": "runtime"
+    },
+    {
+      "id": 19,
+      "name": "php",
+      "tag": "apache",
+      "description": "PHP scripting language with Apache web server",
+      "size": "445MB",
+      "pulls": "5.6M",
+      "official": true,
+      "category": "runtime"
+    },
+    {
+      "id": 20,
+      "name": "kafka",
+      "tag": "latest",
+      "description": "Apache Kafka distributed event streaming platform",
+      "size": "321MB",
+      "pulls": "2.4M",
+      "official": true,
+      "category": "messaging"
+    },
+    {
+      "id": 21,
+      "name": "prometheus",
+      "tag": "latest",
+      "description": "Prometheus systems monitoring and alerting toolkit",
+      "size": "198MB",
+      "pulls": "3.2M",
+      "official": true,
+      "category": "monitoring"
+    },
+    {
+      "id": 22,
+      "name": "influxdb",
+      "tag": "latest",
+      "description": "InfluxDB time series database for metrics and events",
+      "size": "289MB",
+      "pulls": "1.7M",
+      "official": true,
+      "category": "database"
+    },
+    {
+      "id": 23,
+      "name": "traefik",
+      "tag": "latest",
+      "description": "Traefik modern HTTP reverse proxy and load balancer",
+      "size": "123MB",
+      "pulls": "4.8M",
+      "official": true,
+      "category": "proxy"
+    },
+    {
+      "id": 24,
+      "name": "portainer",
+      "tag": "latest",
+      "description": "Portainer lightweight management UI for Docker",
+      "size": "234MB",
+      "pulls": "6.3M",
+      "official": true,
+      "category": "management"
+    },
+    {
+      "id": 25,
+      "name": "registry",
+      "tag": "latest",
+      "description": "Docker Registry server application for storing images",
+      "size": "24MB",
+      "pulls": "3.5M",
+      "official": true,
+      "category": "storage"
+    },
+    {
+      "id": 26,
+      "name": "memcached",
+      "tag": "alpine",
+      "description": "Memcached distributed memory object caching system",
+      "size": "15MB",
+      "pulls": "2.9M",
+      "official": true,
+      "category": "cache"
+    },
+    {
+      "id": 27,
+      "name": "caddy",
+      "tag": "latest",
+      "description": "Caddy modern HTTP/2 web server with automatic HTTPS",
+      "size": "42MB",
+      "pulls": "3.7M",
+      "official": true,
+      "category": "web"
+    },
+    {
+      "id": 28,
+      "name": "flask",
+      "tag": "python3.9",
+      "description": "Flask lightweight WSGI web application framework",
+      "size": "198MB",
+      "pulls": "1.2M",
+      "official": true,
+      "category": "framework"
+    },
+    {
+      "id": 29,
+      "name": "logstash",
+      "tag": "latest",
+      "description": "Logstash server-side data processing pipeline",
+      "size": "812MB",
+      "pulls": "1.8M",
+      "official": true,
+      "category": "logging"
+    },
+    {
+      "id": 30,
+      "name": "kong",
+      "tag": "alpine",
+      "description": "Kong cloud-native API gateway and microservices management",
+      "size": "67MB",
+      "pulls": "1.4M",
+      "official": true,
+      "category": "api"
+    }
+  ]
+}
